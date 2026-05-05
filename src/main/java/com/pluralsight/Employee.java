@@ -63,4 +63,15 @@ public class Employee {
             return 0;
         }
     }
+    public int punchIn(int time){
+        time = 10;
+        this.hoursWorked = time;
+        return 0;
+    }
+    public int punchOut(int time){
+        time = 14;
+
+
+        return 0;
+    }
 }
